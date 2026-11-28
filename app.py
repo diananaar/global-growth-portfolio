@@ -12,8 +12,47 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📈 Global Growth Portfolio")
-st.caption("Financial Analytics | Dashboard de inversión")
+# PORTADA DEL PROYECTO
+
+st.markdown("""
+<div style="text-align: center; padding: 25px 10px;">
+
+    <p style="color: #94A3B8; font-size: 17px;">
+        INSTITUTO TECNOLÓGICO METROPOLITANO
+    </p>
+
+    <h1 style="color: #38BDF8; font-size: 42px;">
+        GLOBAL GROWTH PORTFOLIO
+    </h1>
+
+    <h3 style="color: #F1F5F9;">
+        Dashboard de análisis financiero y gestión del riesgo
+    </h3>
+
+    <p style="color: #CBD5E1; font-size: 20px;">
+        Diana Marcela Naar Álvarez
+    </p>
+
+    <p style="color: #94A3B8; font-size: 16px;">
+        2026
+    </p>
+
+</div>
+""", unsafe_allow_html=True)
+
+st.markdown("""
+### Objetivo
+
+Analizar el comportamiento financiero de un portafolio de
+inversión conformado por Apple, Microsoft y Alphabet,
+mediante herramientas de programación, estadística y
+visualización interactiva, con el propósito de evaluar
+su rentabilidad, riesgo y diversificación frente al
+benchmark SPY, facilitando la interpretación de los
+resultados y la toma de decisiones financieras.
+""")
+
+st.divider()
 
 activos = ["AAPL", "MSFT", "GOOGL"]
 benchmark = "SPY"
@@ -389,3 +428,12 @@ st.caption(
     "Global Growth Portfolio | Proyecto académico "
     "| Fuente: Yahoo Finance | Python y Streamlit"
 )
+
+
+# =====================================================
+# COMPLEMENTO DEL DASHBOARD - GLOBAL GROWTH PORTFOLIO
+# =====================================================
+
+from scipy import stats
+from urllib.request import urlopen
+from io import BytesIO
